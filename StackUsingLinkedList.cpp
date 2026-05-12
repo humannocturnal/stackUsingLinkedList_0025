@@ -46,6 +46,7 @@ public:
         cout << "Popped Value: " << temp->data << endl;
     }
 
+    //peek/top operation: retrieve the value of the top element without removing it from the stack
     void peek()
     {
         if (top == NULL)
@@ -91,12 +92,12 @@ int main ()
         case 1:
             cout << "Enter value to push: ";
             cin >> value;
-            stack.push(value);
+            stack.push(value); //push the entered value onto the stack
             break;
         case 2:
             if (!stack.isEmpty())
             {
-                stack.pop();
+                stack.pop(); //pop the top element from the stack
             }
             else
             {
@@ -106,7 +107,7 @@ int main ()
         case 3:
             if (!stack.isEmpty())
             {
-                stack.peek();
+                stack.peek(); //get the value of the top element
             }
             else
             {
