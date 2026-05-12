@@ -36,7 +36,7 @@ public:
 
     void pop()
     {
-        if (listEmpty())
+        if (isEmpty())
         {
             cout << "Stack is empty." << endl;
         }
@@ -44,5 +44,13 @@ public:
         Node* temp = top;
         top = top->next;
         cout << "Popped Value: " << temp->data << endl;
+    }
+
+    void peek()
+    {
+        if (top == NULL)
+        {
+            cout << "List is Empty." << endl;
+        }
     }
 };
