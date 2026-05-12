@@ -33,4 +33,13 @@ public:
         cout << "Push Value: " << value << endl;
         return value;
     }
+
+    void pop()
+    {
+        if (listEmpty())
+        {
+            cout << "Stack is empty. Cannot pop." << endl;
+            return;
+        }
+    }
 };
