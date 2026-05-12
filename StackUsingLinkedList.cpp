@@ -12,3 +12,15 @@ class Node {
     }
 };
 
+//stack class
+class Stack
+{
+private:
+    Node* top;//pointer to the top of the stack
+
+public:
+    Stack()
+    {
+        top = NULL;
+    }
+};
