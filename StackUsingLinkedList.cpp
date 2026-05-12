@@ -108,7 +108,11 @@ int main ()
             {
                 stack.peek();
             }
-
+            else
+            {
+                cout << "Stack is empty. Cannot peek." << endl;
+            }
+            break;
         }
     };
 }
