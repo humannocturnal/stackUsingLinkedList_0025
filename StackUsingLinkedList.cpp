@@ -113,6 +113,9 @@ int main ()
                 cout << "Stack is empty. Cannot peek." << endl;
             }
             break;
+        case 4:
+            cout << "Exiting program." << endl;
+            break;
         }
         cout << endl;
     };
